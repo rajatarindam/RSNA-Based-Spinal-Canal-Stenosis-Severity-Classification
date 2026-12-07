@@ -1,0 +1,12 @@
+torch>=2.1.0
+torchvision>=0.16.0
+numpy
+pandas
+pydicom
+opencv-python
+matplotlib
+scikit-learn
+pillow
+einops
+scikit-image
+monai==1.5
