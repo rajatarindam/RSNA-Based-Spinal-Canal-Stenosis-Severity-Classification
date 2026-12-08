@@ -22,7 +22,7 @@ __pycache__/
 /utils/
 /docs/*
 !/docs/.gitkeep
-!/docs/Coordinate_Guided_SCS_Project_Documentation.docx
+!/docs/Coordinate_Guided_SCS_Project_Documentation.pdf
 
 # Unused files in active packages
 /configs/*
